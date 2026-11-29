@@ -89,6 +89,3 @@ flowchart LR
 - Add a C API shim for embedding the simulator in other harnesses
 - Add Linux perf sample parsing for host-level correlation
 
-## Safety note
-
-This is a public learning and showcase repo. It uses synthetic scenarios only.
