@@ -1,5 +1,7 @@
 # 6g-ran-edge-lab
 
+**Live site:** [https://gerardrecinto.github.io/6g-ran-edge/](https://gerardrecinto.github.io/6g-ran-edge/)
+
 C++ wireless edge lab for modeling RAN capacity, slice-aware scheduling, mobility pressure, and platform observability across LTE, 5G NR, Wi-Fi, and 6G research scenarios.
 
 ![demo](docs/assets/demo.gif)
